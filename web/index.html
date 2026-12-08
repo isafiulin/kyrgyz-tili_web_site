@@ -1,24 +1,143 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="KyrgyzTili Learn & Play — образовательный проект для изучения кыргызского языка.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>KyrgyzTili Learn &amp; Play — учите кыргызский язык играя</title>
+  <meta name="description" content="Бесплатное приложение для изучения кыргызского языка для детей и взрослых: флешкарты, поиск слов, написание, пары и составление предложений. Кыргыз тилин оюн аркылуу үйрөнүңүз. Learn Kyrgyz through games.">
+  <meta name="theme-color" content="#FA4F26">
+
+  <!--
+    All routes (/, /privacy, /terms) are served by this one file, so the
+    canonical URL is set from the current path rather than hard-coded.
+  -->
+  <script>
+    (function () {
+      var path = location.pathname.replace(/\/+$/, '') || '/';
+      var link = document.createElement('link');
+      link.rel = 'canonical';
+      link.href = 'https://kyrgyz-til-play.web.app' + path;
+      document.head.appendChild(link);
+    })();
+  </script>
+
+  <!-- Social previews (Telegram, WhatsApp, VK, Facebook, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KyrgyzTili Learn &amp; Play">
+  <meta property="og:title" content="KyrgyzTili Learn &amp; Play — учите кыргызский язык играя">
+  <meta property="og:description" content="Флешкарты, поиск слов, пары и предложения. Бесплатно для iPhone и Android.">
+  <meta property="og:image" content="https://kyrgyz-til-play.web.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Экраны приложения KyrgyzTili Learn &amp; Play и кыргызские слова">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="ky_KG">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KyrgyzTili Learn &amp; Play — учите кыргызский язык играя">
+  <meta name="twitter:description" content="Флешкарты, поиск слов, пары и предложения. Бесплатно.">
+  <meta name="twitter:image" content="https://kyrgyz-til-play.web.app/og-image.jpg">
+
+  <!-- Safari on iPhone shows an "Open in App Store" banner -->
+  <meta name="apple-itunes-app" content="app-id=6758733887">
 
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="KyrgyzTili Learn & Play">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>KyrgyzTili Learn & Play</title>
+  <meta name="apple-mobile-web-app-title" content="KyrgyzTili">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "KyrgyzTili Learn & Play",
+    "alternateName": ["Kyrgyz Tili Learn and Play", "Кыргыз тили"],
+    "description": "Бесплатное приложение для изучения кыргызского языка через игры: флешкарты, поиск слов, написание слов, пары и составление предложений.",
+    "url": "https://kyrgyz-til-play.web.app/",
+    "image": "https://kyrgyz-til-play.web.app/og-image.jpg",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "iOS, Android",
+    "inLanguage": ["ky", "ru", "en"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "installUrl": [
+      "https://apps.apple.com/kg/app/kyrgyz-tili-learn-play/id6758733887",
+      "https://play.google.com/store/apps/details?id=kg.ronin.kyrgyz_til_play"
+    ]
+  }
+  </script>
+
+  <style>
+    html, body { margin: 0; background: #FFF7F3; }
+    #seo {
+      max-width: 640px; margin: 0 auto; padding: 48px 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #514F63; line-height: 1.5; text-align: center;
+    }
+    #seo img.logo { width: 96px; height: 96px; border-radius: 22px; }
+    #seo h1 { color: #3B3550; font-size: 28px; margin: 16px 0 8px; }
+    #seo h2 { color: #3B3550; font-size: 20px; margin: 32px 0 8px; }
+    #seo p, #seo li { color: #6A687E; }
+    #seo ul { list-style: none; padding: 0; }
+    #seo a { color: #FA4F26; }
+    #seo .stores a {
+      display: inline-block; margin: 6px; padding: 12px 20px; border-radius: 12px;
+      background: #FA4F26; color: #fff; text-decoration: none; font-weight: 600;
+    }
+  </style>
 </head>
 <body>
+  <!--
+    Plain-HTML copy of the landing for search engines, link previews and
+    visitors without JavaScript. Shown while Flutter loads and removed on its
+    first frame. Keep it in sync with local_site_content_repository.dart.
+  -->
+  <main id="seo">
+    <img class="logo" src="icons/Icon-192.png" alt="KyrgyzTili Learn &amp; Play" width="96" height="96">
+    <h1>Изучайте кыргызский язык легко и с интересом</h1>
+    <p>KyrgyzTili Learn &amp; Play помогает детям и взрослым учить слова и выражения через игровую практику, короткие сессии и живой прогресс.</p>
+
+    <div class="stores">
+      <a href="https://play.google.com/store/apps/details?id=kg.ronin.kyrgyz_til_play">Скачать для Android</a>
+      <a href="https://apps.apple.com/kg/app/kyrgyz-tili-learn-play/id6758733887">Скачать для iOS</a>
+    </div>
+
+    <h2>Игры для изучения кыргызского</h2>
+    <ul>
+      <li>Флешкарты: запоминайте слова и их произношение</li>
+      <li>Найди слова: ищите кыргызские слова в сетке букв</li>
+      <li>Написание слов: тренируйте правописание</li>
+      <li>Найди пары: сопоставляйте слово и перевод</li>
+      <li>Составь предложение: собирайте фразы из слов</li>
+      <li>Лидерборд и список выученных слов</li>
+    </ul>
+
+    <h2>О проекте</h2>
+    <p>Это образовательный проект с акцентом на ежедневную практику. Приложение объединяет обучение словам, повторение и игровые форматы.</p>
+
+    <h2 lang="ky">Кыргыз тилин жеңил жана кызыктуу үйрөнүңүз</h2>
+    <p lang="ky">KyrgyzTili Learn &amp; Play балдарга жана чоңдорго сөздөрдү оюн форматында, кыска машыгуулар жана туруктуу прогресс аркылуу үйрөнүүгө жардам берет.</p>
+
+    <h2 lang="en">Learn Kyrgyz in a simple and playful way</h2>
+    <p lang="en">KyrgyzTili Learn &amp; Play helps kids and adults learn words and expressions through game-based practice, short sessions, and visible progress.</p>
+
+    <p>
+      <a href="/privacy">Политика конфиденциальности</a> ·
+      <a href="/terms">Условия использования</a>
+    </p>
+  </main>
+
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('seo');
+      if (el) el.remove();
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

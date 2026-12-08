@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kyrgyz-til-play.web.app/sitemap.xml

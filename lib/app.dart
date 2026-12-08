@@ -97,7 +97,7 @@ class _KyrgyzTiliWebAppState extends State<KyrgyzTiliWebApp> {
   Widget build(BuildContext context) {
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
-      title: 'KyrgyzTili Learn & Play',
+      title: 'KyrgyzTili Learn & Play — учите кыргызский язык играя',
       theme: AppTheme.light(),
       routerConfig: _router,
     );
