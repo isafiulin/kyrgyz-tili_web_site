@@ -42,6 +42,13 @@ analyzer:
     - "lib/generated/*"
     - "**/generated*.dart"
     - "lib/presentation/widgets/independent/dropdown_textfield/dropdown_textfield.dart"
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
 
 linter:
   rules:
