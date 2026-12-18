@@ -104,7 +104,7 @@ class _SitePageState extends State<SitePage> {
                               ClipRRect(
                                 borderRadius: BorderRadius.circular(14),
                                 child: Image.asset(
-                                  'assets/site_images/icon.jpeg',
+                                  'assets/site_images/icon.png',
                                   width: 52,
                                   height: 52,
                                   fit: BoxFit.cover,
@@ -147,10 +147,7 @@ class _SitePageState extends State<SitePage> {
                                     aspectRatio: 16 / 11,
                                     child: ClipRRect(
                                       borderRadius: BorderRadius.circular(24),
-                                      child: Image.asset(
-                                        'assets/site_images/hero.jpeg',
-                                        fit: BoxFit.cover,
-                                      ),
+                                      child: _heroImage(),
                                     ),
                                   ),
                                 ),
@@ -168,11 +165,7 @@ class _SitePageState extends State<SitePage> {
                               const SizedBox(height: 14),
                               ClipRRect(
                                 borderRadius: BorderRadius.circular(24),
-                                child: Image.asset(
-                                  'assets/site_images/hero.jpeg',
-                                  fit: BoxFit.cover,
-                                  height: 280,
-                                ),
+                                child: SizedBox(height: 280, child: _heroImage()),
                               ),
                             ],
                           );
@@ -370,8 +363,8 @@ class _SitePageState extends State<SitePage> {
       builder: (context, constraints) {
         final wide = constraints.maxWidth > 900;
         final children = [
-          _galleryImage('assets/site_images/kg_boy_1.png'),
-          _galleryImage('assets/site_images/kg_girl_1.png'),
+          _galleryImage('assets/site_images/kg_boy_1.png', sunX: 718),
+          _galleryImage('assets/site_images/kg_girl_1.png', sunX: 722),
         ];
         if (wide) {
           return Row(
@@ -393,12 +386,50 @@ class _SitePageState extends State<SitePage> {
     );
   }
 
-  Widget _galleryImage(String path) {
+  Widget _heroImage() {
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        Image.asset('assets/site_images/hero.jpeg', fit: BoxFit.cover),
+        Image.asset(
+          'assets/site_images/hero_sun.png',
+          fit: BoxFit.cover,
+          excludeFromSemantics: true,
+        ),
+      ],
+    );
+  }
+
+  Widget _galleryImage(String path, {required double sunX}) {
     return ClipRRect(
       borderRadius: BorderRadius.circular(20),
       child: AspectRatio(
         aspectRatio: 2 / 3,
-        child: Image.asset(path, fit: BoxFit.cover),
+        // ponytail: use the original illustrations' pixel coordinates.
+        child: FittedBox(
+          fit: BoxFit.cover,
+          child: SizedBox(
+            width: 1024,
+            height: 1536,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                Image.asset(path),
+                // https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg
+                Positioned(
+                  left: sunX - 162,
+                  top: 241,
+                  width: 324,
+                  height: 324,
+                  child: Image.asset(
+                    'assets/site_images/kg_sun.png',
+                    excludeFromSemantics: true,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }
