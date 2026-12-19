@@ -39,7 +39,7 @@ const _ru = SiteContent(
 # Политика конфиденциальности
 **KyrgyzTili Learn & Play**
 
-Последнее обновление: 08.02.2026
+Последнее обновление: 19.12.2026
 
 ---
 
@@ -59,7 +59,8 @@ const _ru = SiteContent(
 
 В зависимости от выбранного способа, мы можем получать:
 - уникальный идентификатор пользователя (UID)
-- имя профиля (если предоставлено)
+- имя профиля (его видят другие пользователи в рейтинге)
+- адрес электронной почты (при входе через Google или Apple)
 - техническую информацию, необходимую для авторизации
 
 **Мы не собираем и не храним пароли пользователей.**
@@ -68,16 +69,22 @@ const _ru = SiteContent(
 
 ### 2.2 Данные об использовании приложения
 Для улучшения работы Приложения могут сохраняться:
-- прогресс обучения (изученные слова, ошибки, достижения)
-- статистика активности (время использования, количество сессий)
-- внутриигровые показатели (очки опыта, уровни)
+- число изученных слов, очки опыта и время занятий - в профиле аккаунта
+- подробный прогресс (какие слова и темы пройдены, ошибки) - только на вашем устройстве
 
-Эти данные используются **исключительно для работы функционала Приложения**.
+Мы также собираем статистику использования: какие экраны, игры и темы открывались, результаты тренировок, события покупок, модель устройства, версия операционной системы и Приложения, язык. На нашем сервере она привязана к случайному номеру установки, а не к имени, почте или аккаунту, и хранится не дольше 400 дней. Введённые вами тексты и IP-адрес в ней не сохраняются.
+
+Google Firebase Analytics может автоматически получать идентификатор установки, данные об устройстве и примерное местоположение (страну или регион) по IP-адресу. Точное местоположение Приложение не запрашивает.
 
 ---
 
-### 2.3 Реклама
-В Приложении **может отображаться реклама**.
+### 2.3 Отчёты о сбоях
+При ошибках Приложение отправляет технический отчёт в Firebase Crashlytics: описание сбоя, модель устройства, версии операционной системы и Приложения. Отчёты нужны только для исправления ошибок.
+
+---
+
+### 2.4 Реклама
+В версии для Android **может отображаться реклама** (Google AdMob). В версии для iPhone и iPad рекламы нет.
 
 Рекламные сети могут автоматически собирать:
 - обезличенные данные об устройстве
@@ -88,8 +95,8 @@ const _ru = SiteContent(
 
 ---
 
-### 2.4 Платежи и поддержка проекта
-В Приложении могут быть доступны единоразовые платежи (донаты) в качестве поддержки проекта.
+### 2.5 Платежи и подписка
+В Приложении могут быть доступны единоразовые платежи в качестве поддержки проекта и подписка «Грамматика Plus» (на iPhone и iPad).
 Мы не обрабатываем и не храним данные банковских карт или платёжную информацию.
 
 Все платежи обрабатываются через официальные платёжные системы магазинов приложений (Google Play / App Store).
@@ -102,7 +109,7 @@ const _ru = SiteContent(
 - сохранения прогресса пользователя
 - улучшения качества обучения
 - аналитики и исправления ошибок
-- отображения рекламы (если включена)
+- отображения рекламы (только в версии для Android)
 
 ---
 
@@ -125,7 +132,9 @@ const _ru = SiteContent(
 - выйти из аккаунта
 - удалить аккаунт и связанные с ним данные через настройки Приложения
 
-После удаления аккаунта данные пользователя удаляются без возможности восстановления, за исключением случаев, предусмотренных законом.
+После удаления аккаунта данные пользователя удаляются без возможности восстановления, за исключением случаев, предусмотренных законом. Статистика, не связанная с аккаунтом, удаляется по истечении срока хранения.
+
+Удаление аккаунта не отменяет подписку: её нужно отменить отдельно в настройках аккаунта Apple.
 
 ---
 
@@ -152,7 +161,7 @@ Email: isafiulin00@gmail.com
 # Условия использования
 **Kyrgyz Tili Learn and Play**
 
-Дата последнего обновления: 08.02.2026
+Дата последнего обновления: 19.12.2026
 
 Настоящие Условия использования (далее - «Условия») регулируют порядок использования мобильного приложения Kyrgyz Tili Learn and Play (далее - «Приложение»).
 
@@ -180,7 +189,12 @@ Kyrgyz Tili Learn and Play - это образовательное мобиль�
 ## 3. Платежи и поддержка проекта
 В Приложении могут быть доступны:
 - единоразовые добровольные платежи в качестве поддержки проекта
-- другие платные функции (если будут добавлены в будущем)
+- подписка «Грамматика Plus» (на iPhone и iPad)
+
+Подписка «Грамматика Plus» открывает платные материалы раздела грамматики; что именно в неё входит, указано на экране покупки. Доступны планы на месяц и на неделю, цена показана перед покупкой.
+- Оплата списывается с аккаунта Apple при подтверждении покупки.
+- Подписка продлевается автоматически на тот же срок, если не отменить её не позднее чем за 24 часа до конца текущего периода.
+- Управлять подпиской и отменить её можно в настройках аккаунта App Store. После отмены доступ сохраняется до конца оплаченного периода.
 
 Все платежи являются необязательными и не влияют на базовую доступность Приложения, если иное не указано отдельно.
 
@@ -271,10 +285,99 @@ const _ky = SiteContent(
   contactTelegram: 'Telegram аркылуу жазуу',
   contactInstagram: 'Instagram',
   footer: 'Бардык укуктар корголгон.',
-  privacyText:
-      '1. Жалпы жоболор\nБул Купуялык саясаты KyrgyzTili Learn & Play сайты жана колдонмосунда маалыматтарды иштетүү тартибин аныктайт. Сервисти колдонуу бул саясатка макулдукту билдирет.\n\n2. Кандай маалымат чогултабыз\nТүзмөктүн техникалык маалыматын, функцияларды колдонуу боюнча статистиканы жана колдонуучу өз каалоосу менен жөнөткөн байланыш маалыматтарын иштетишибиз мүмкүн.\n\n3. Иштетүүнүн максаты\nМаалымат сервис иштеши үчүн, окутуунун сапатын жакшыртуу үчүн, туруктуулукту талдоо үчүн жана колдонуучунун кайрылууларына жооп берүү үчүн колдонулат.\n\n4. Үчүнчү тарапка берүү\nБиз жеке маалыматтарды сатпайбыз. Маалымат мыйзам чегинде жана сервис иштеши үчүн зарыл болгон өнөктөштөргө гана берилиши мүмкүн.\n\n5. Сактоо жана коргоо\nМаалыматты уруксатсыз жетүүдөн, өзгөртүүдөн же жоготуудан коргоо үчүн техникалык жана уюштуруучулук чараларды колдонобуз.\n\n6. Колдонуучунун укуктары\nКолдонуучу өз маалыматтарын тактоо, жаңылоо же өчүрүү боюнча өтүнүч бере алат. Бул үчүн сайттагы байланыштар аркылуу кайрылыңыз.\n\n7. Документтин жаңыртылышы\nСаясат мезгил-мезгили менен жаңыртылышы мүмкүн. Актуалдуу версия түз URL менен жеткиликтүү: /privacy',
+  privacyText: '''
+# Купуялык саясаты
+**KyrgyzTili Learn & Play**
+
+Акыркы жаңыртуу: 19.12.2026
+
+---
+
+## 1. Жалпы жоболор
+Бул Купуялык саясаты **KyrgyzTili Learn & Play** мобилдик колдонмосу (мындан ары - «Колдонмо») кандай маалыматтарды чогултарын, аларды кантип колдонорун жана коргоорун түшүндүрөт. Колдонмону колдонуу менен сиз бул саясатка макул болосуз.
+
+---
+
+## 2. Кандай маалымат чогултабыз
+### 2.1 Аккаунт маалыматтары
+Колдонмону анонимдүү колдонсо же Google же Apple аркылуу кирсе болот. Кирүү ыкмасына жараша биз төмөнкүлөрдү алышыбыз мүмкүн:
+- колдонуучунун уникалдуу идентификатору (UID)
+- профилдин аты (аны рейтингде башка колдонуучулар көрөт)
+- электрондук почта дареги (Google же Apple аркылуу киргенде)
+- кирүү үчүн керектүү техникалык маалымат
+
+**Биз колдонуучулардын сырсөздөрүн чогултпайбыз жана сактабайбыз.**
+
+---
+
+### 2.2 Колдонуу жөнүндө маалымат
+- Үйрөнүлгөн сөздөрдүн саны, тажрыйба упайлары жана машыгуу убактысы аккаунттун профилинде сакталат.
+- Толук прогресс (кайсы сөздөр жана темалар өтүлгөнү, каталар) сиздин түзмөгүңүздө гана сакталат.
+
+Ошондой эле колдонуу статистикасын чогултабыз: кайсы экрандар, оюндар жана темалар ачылганы, машыгуунун жыйынтыктары, сатып алуу окуялары, түзмөктүн модели, операциялык системанын жана Колдонмонун версиясы, тил. Биздин серверде ал атыңызга, почтаңызга же аккаунтуңузга эмес, орнотуунун кокустук номерине байланат жана 400 күндөн ашык сакталбайт. Анда сиз жазган тексттер жана IP-дарек сакталбайт.
+
+Google Firebase Analytics орнотуунун идентификаторун, түзмөк жөнүндө маалыматты жана IP-дарек боюнча болжолдуу жайгашкан жерди (өлкө же аймак) автоматтык түрдө алышы мүмкүн. Колдонмо так жайгашкан жериңизди сурабайт.
+
+---
+
+### 2.3 Каталар жөнүндө отчёттор
+Ката кеткенде Колдонмо Firebase Crashlytics кызматына техникалык отчёт жөнөтөт: катанын сүрөттөлүшү, түзмөктүн модели, операциялык системанын жана Колдонмонун версиялары. Отчёттор каталарды оңдоо үчүн гана колдонулат.
+
+---
+
+### 2.4 Жарнама
+Android версиясында **жарнама көрсөтүлүшү мүмкүн** (Google AdMob). Жарнама тармактары түзмөк жөнүндө маалыматты, жарнама идентификаторлорун жана жарнама менен иштөө маалыматтарын өз саясаттарына ылайык автоматтык түрдө чогултушу мүмкүн. iPhone жана iPad версиясында жарнама жок.
+
+---
+
+### 2.5 Төлөмдөр жана жазылуу
+Колдонмодо долбоорду колдоо үчүн бир жолку төлөмдөр жана «Грамматика Plus» жазылуусу (iPhone жана iPad) болушу мүмкүн. Бардык төлөмдөр колдонмо дүкөндөрү (Google Play / App Store) аркылуу жүргүзүлөт. Биз банк карталарынын жана төлөмдөрдүн маалыматтарын иштетпейбиз жана сактабайбыз.
+
+---
+
+## 3. Маалыматты кантип колдонобуз
+- Колдонмонун иштеши жана аккаунтка кирүү үчүн
+- прогрессти сактоо жана рейтингди көрсөтүү үчүн
+- талдоо жана окутуунун сапатын жакшыртуу үчүн
+- каталарды табуу жана оңдоо үчүн
+- жарнама көрсөтүү үчүн (Android версиясында гана)
+
+---
+
+## 4. Сактоо жана коргоо
+Маалыматтар булут кызматтарында (Google Firebase) жана биздин серверде сакталат жана акылга сыярлык коопсуздук чаралары менен корголот.
+
+---
+
+## 5. Үчүнчү тарапка берүү
+Биз жеке маалыматтарды сатпайбыз. Аларды төмөнкү учурларда гана беребиз:
+- Колдонмонун иштеши үчүн керектүү кызматтарга (кирүү, маалымат сактоо, талдоо, каталар жөнүндө отчёттор, Android'де жарнама)
+- мыйзам талап кылганда
+
+---
+
+## 6. Аккаунтту жана маалыматтарды өчүрүү
+Каалаган убакта Колдонмонун «Профиль» экранында аккаунттан чыгып же аккаунтту жана ага байланыштуу маалыматтарды өчүрө аласыз. Мыйзамда каралган учурлардан тышкары, өчүрүлгөн маалымат калыбына келтирилбейт. Аккаунтка байланбаган статистика сактоо мөөнөтү бүткөндө өчүрүлөт.
+
+Аккаунтту өчүрүү жазылууну токтотпойт: аны Apple аккаунтунун жөндөөлөрүнөн өзүнчө токтотуу керек.
+
+---
+
+## 7. Балдардын купуялыгы
+Колдонмо 13 жашка чейинки балдардын жеке маалыматтарын ата-энесинин макулдугусуз чогултууга арналган эмес. Маалымат жаңылыш чогултулган деп ойлосоңуз, бизге жазыңыз.
+
+---
+
+## 8. Саясаттын өзгөрүшү
+Бул саясат мезгил-мезгили менен жаңыртылышы мүмкүн. Акыркы версиясы ар дайым ушул баракчада жеткиликтүү.
+
+---
+
+## 9. Байланыш
+Email: isafiulin00@gmail.com
+''',
   termsText:
-      '1. Шарттарды кабыл алуу\nKyrgyzTili Learn & Play сервисин колдонуу менен колдонуучу ушул колдонуу шарттарына макул болот.\n\n2. Сервистин максаты\nСервис кыргыз тилин окутуу үчүн арналган. Колдонуучу сервисти мыйзамдуу жана ак ниеттүү колдонууга милдеттүү.\n\n3. Колдонуучунун жоопкерчилиги\nКолдонуучу берген маалыматтын тактыгына жана сервис колдонуудагы аракеттерине өзү жооп берет. Системаны бузууга же чектөөлөрдү айланып өтүүгө аракет кылууга тыюу салынат.\n\n4. Интеллектуалдык менчик\nСервисдеги контент, дизайн, программалык код жана башка материалдар долбоордун укук ээлерине таандык (эгер өзгөчө белгиленбесе).\n\n5. Жоопкерчиликти чектөө\nСервис "болгондой" негизде берилет. Биз ката болбойт же дайыма үзгүлтүксүз иштейт деп кепилдик бербейбиз жана кыйыр чыгымдар үчүн жоопкерчилик албайбыз.\n\n6. Өзгөртүүлөр\nБиз сервисти жана колдонуу шарттарын жаңырта алабыз. Жаңы редакция сайтта жарыяланган учурдан тартып күчүнө кирет.\n\n7. Байланыш\nЮридикалык жана уюштуруучулук суроолор боюнча: isafiulin00@gmail.com.\nТүз URL: /terms',
+      '1. Шарттарды кабыл алуу\nKyrgyzTili Learn & Play сервисин колдонуу менен колдонуучу ушул колдонуу шарттарына макул болот.\n\n2. Сервистин максаты\nСервис кыргыз тилин окутуу үчүн арналган. Колдонуучу сервисти мыйзамдуу жана ак ниеттүү колдонууга милдеттүү.\n\n3. Колдонуучунун жоопкерчилиги\nКолдонуучу берген маалыматтын тактыгына жана сервис колдонуудагы аракеттерине өзү жооп берет. Системаны бузууга же чектөөлөрдү айланып өтүүгө аракет кылууга тыюу салынат.\n\n4. Интеллектуалдык менчик\nСервисдеги контент, дизайн, программалык код жана башка материалдар долбоордун укук ээлерине таандык (эгер өзгөчө белгиленбесе).\n\n5. Жоопкерчиликти чектөө\nСервис "болгондой" негизде берилет. Биз ката болбойт же дайыма үзгүлтүксүз иштейт деп кепилдик бербейбиз жана кыйыр чыгымдар үчүн жоопкерчилик албайбыз.\n\n6. Өзгөртүүлөр\nБиз сервисти жана колдонуу шарттарын жаңырта алабыз. Жаңы редакция сайтта жарыяланган учурдан тартып күчүнө кирет.\n\n7. Төлөмдөр жана жазылуу\nКолдонмодо долбоорду колдоо үчүн бир жолку төлөмдөр жана «Грамматика Plus» жазылуусу (iPhone жана iPad) болушу мүмкүн. Жазылуу сатып алуу экранында көрсөтүлгөн грамматиканын акы төлөнүүчү материалдарын ачат. Бир айлык жана бир жумалык пландар бар, баасы сатып алуудан мурун көрсөтүлөт. Төлөм сатып алууну ырастаганда Apple аккаунтуңуздан алынат. Учурдагы мөөнөт бүткөнгө чейин кеминде 24 саат калганда токтотулбаса, жазылуу ошол эле мөөнөткө автоматтык түрдө узартылат. Жазылууну App Store аккаунтунун жөндөөлөрүнөн башкарып же токтото аласыз, мүмкүнчүлүк төлөнгөн мөөнөттүн аягына чейин сакталат. Акчаны кайтаруу колдонмо дүкөндөрүнүн эрежелери боюнча жүргүзүлөт.\n\n8. Байланыш\nЮридикалык жана уюштуруучулук суроолор боюнча: isafiulin00@gmail.com.\nТүз URL: /terms',
 );
 
 const _en = SiteContent(
@@ -299,8 +402,97 @@ const _en = SiteContent(
   contactTelegram: 'Message in Telegram',
   contactInstagram: 'Instagram',
   footer: 'All rights reserved.',
-  privacyText:
-      '1. General provisions\nThis Privacy Policy describes how data is processed when using the KyrgyzTili Learn & Play website and application. By using the service, you agree to this Policy.\n\n2. Data we may collect\nWe may process device technical data, usage analytics, and contact details that users voluntarily provide through support channels.\n\n3. Purpose of processing\nData is used to provide core functionality, improve learning quality, monitor product stability, respond to user requests, and prevent abuse.\n\n4. Sharing with third parties\nWe do not sell personal data. Data may be shared only with service providers required to operate the product, and only as permitted by applicable law.\n\n5. Storage and protection\nWe apply reasonable technical and organizational safeguards to protect information from unauthorized access, alteration, loss, or disclosure.\n\n6. User rights\nUsers may request data clarification, update, or deletion where applicable by law. For requests, use the contact details on this website.\n\n7. Policy updates\nWe may update this Policy from time to time. The latest version is always available by direct URL: /privacy',
+  privacyText: '''
+# Privacy Policy
+**KyrgyzTili Learn & Play**
+
+Last updated: 19 December 2026
+
+---
+
+## 1. General provisions
+This Privacy Policy describes what data the **KyrgyzTili Learn & Play** mobile app (the "App") collects, how it is used and how it is protected. By using the App, you agree to this Policy.
+
+---
+
+## 2. Data we collect
+### 2.1 Account data
+You can use the App anonymously or sign in with Google or Apple. Depending on the method, we may receive:
+- a unique user identifier (UID)
+- a profile name (other users see it in the leaderboard)
+- an email address (when you sign in with Google or Apple)
+- technical information needed for sign-in
+
+**We do not collect or store user passwords.**
+
+---
+
+### 2.2 Usage data
+- The number of learned words, experience points and practice time are stored in your account profile.
+- Detailed progress (which words and topics you have done, your mistakes) is stored only on your device.
+
+We also collect usage statistics: which screens, games and topics were opened, practice results, purchase events, device model, operating system and App version, and language. On our server they are tied to a random installation number, not to your name, email or account, and are kept for no longer than 400 days. They do not contain text you type or your IP address.
+
+Google Firebase Analytics may automatically receive an installation identifier, device information and approximate location (country or region) derived from the IP address. The App does not request your precise location.
+
+---
+
+### 2.3 Crash reports
+When an error occurs, the App sends a technical report to Firebase Crashlytics: a description of the crash, the device model, and the operating system and App versions. Reports are used only to fix errors.
+
+---
+
+### 2.4 Advertising
+The Android version **may show ads** (Google AdMob). Ad networks may automatically collect device data, advertising identifiers and data about interaction with ads, under their own policies. The iPhone and iPad version has no ads.
+
+---
+
+### 2.5 Payments and subscription
+The App may offer one-time payments to support the project and the Grammar Plus subscription (on iPhone and iPad). All payments are processed by the app stores (Google Play / App Store). We do not process or store bank card or payment details.
+
+---
+
+## 3. How we use data
+- to provide the App and sign-in
+- to save your progress and show the leaderboard
+- for analytics and to improve learning quality
+- to find and fix errors
+- to show ads (Android version only)
+
+---
+
+## 4. Storage and protection
+Data is stored with cloud services (Google Firebase) and on our own server, and is protected with reasonable security measures.
+
+---
+
+## 5. Sharing with third parties
+We do not sell personal data. We share it only:
+- with services the App needs to work (sign-in, data storage, analytics, crash reports, ads on Android)
+- when required by law
+
+---
+
+## 6. Deleting your account and data
+You can sign out or delete your account and its data at any time in the App, on the Profile screen. Deleted data cannot be restored, except where the law requires us to keep it. Statistics not linked to an account are deleted when their storage period ends.
+
+Deleting the account does not cancel a subscription: cancel it separately in your Apple account settings.
+
+---
+
+## 7. Children's privacy
+The App is not intended to collect personal data from children under 13 without parental consent. If you believe data was collected by mistake, please contact us.
+
+---
+
+## 8. Changes to this Policy
+We may update this Policy from time to time. The latest version is always available on this page.
+
+---
+
+## 9. Contact
+Email: isafiulin00@gmail.com
+''',
   termsText:
-      '1. Acceptance of terms\nBy using the KyrgyzTili Learn & Play website and application, you agree to these Terms of Use.\n\n2. Service purpose\nThe service is intended for educational use to learn Kyrgyz language content. Users must use the service lawfully and in good faith.\n\n3. User account and behavior\nUsers are responsible for the accuracy of submitted information and for actions performed while using the service. Attempts to disrupt operations or gain unauthorized access are prohibited.\n\n4. Intellectual property\nContent, design, software code, visual materials, and other service elements are protected intellectual property of the project rights holders unless stated otherwise.\n\n5. Limitation of liability\nThe service is provided "as is". We do not guarantee uninterrupted operation or absence of errors and are not liable for indirect losses arising from service use.\n\n6. Changes to service and terms\nWe may update product functionality and revise these Terms. Updated versions take effect upon publication on the website.\n\n7. Contact\nFor legal and organizational inquiries: isafiulin00@gmail.com.\nDirect URL: /terms',
+      '1. Acceptance of terms\nBy using the KyrgyzTili Learn & Play website and application, you agree to these Terms of Use.\n\n2. Service purpose\nThe service is intended for educational use to learn Kyrgyz language content. Users must use the service lawfully and in good faith.\n\n3. User account and behavior\nUsers are responsible for the accuracy of submitted information and for actions performed while using the service. Attempts to disrupt operations or gain unauthorized access are prohibited.\n\n4. Intellectual property\nContent, design, software code, visual materials, and other service elements are protected intellectual property of the project rights holders unless stated otherwise.\n\n5. Limitation of liability\nThe service is provided "as is". We do not guarantee uninterrupted operation or absence of errors and are not liable for indirect losses arising from service use.\n\n6. Changes to service and terms\nWe may update product functionality and revise these Terms. Updated versions take effect upon publication on the website.\n\n7. Payments and subscription\nThe App may offer one-time payments to support the project and the Grammar Plus subscription (on iPhone and iPad), which unlocks the paid grammar materials described on the purchase screen. Monthly and weekly plans are available; the price is shown before purchase. Payment is charged to your Apple account when you confirm the purchase. The subscription renews automatically for the same period unless it is cancelled at least 24 hours before the end of the current period. You can manage or cancel it in your App Store account settings; access remains until the end of the paid period. Refunds are handled by the app stores under their rules.\n\n8. Contact\nFor legal and organizational inquiries: isafiulin00@gmail.com.\nDirect URL: /terms',
 );
